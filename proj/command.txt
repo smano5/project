@@ -1,0 +1,7 @@
+sudo chmod -R 777 nbs/ 
+docker-compose up -d 
+docker ps
+docker exec <container_id> hdfs dfs -put /home/nbs/benzene.csv /benzene.csv
+docker exec <container_id> hdfs dfs -put /home/nbs/formaldehyde.csv /formaldehyde.csv
+docker exec <container_id> hdfs dfs -put /home/nbs/carbon_dioxide.csv /carbon_dioxide.csv
+
